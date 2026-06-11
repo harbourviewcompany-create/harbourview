@@ -38,3 +38,10 @@ tmp-test-*.bin
 !.dev.vars.example
 
 !.env.example
+
+# Harbourview private import package artifacts
+# The populated audit-control CSVs contain private uploaded-file metadata and must not be committed to this public repository.
+package_data/templates/*.csv
+package_data/*.zip
+!package_data/templates/README.md
+!package_data/templates/.gitkeep

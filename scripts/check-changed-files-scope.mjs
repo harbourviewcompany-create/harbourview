@@ -29,6 +29,21 @@ const allowedByProfile = {
     '.github/workflows/preview-verification.yml',
     '.github/workflows/protected-production-smoke.yml',
     '.github/workflows/post-merge-verification.yml',
+    // Harbourview import-control packet. These paths are still branch-only,
+    // dry-run safe, and keep private CSV artifacts outside the public repo.
+    '.gitignore',
+    'package.json',
+    'docs/control/HARBOURVIEW_IMPORT_LOAD_PLAN.md',
+    'docs/control/HARBOURVIEW_IMPORT_PR_EVIDENCE.md',
+    'package_data/templates/README.md',
+    'scripts/harbourview-import/load-source-registry-and-file-aliases.ps1',
+    'scripts/harbourview-import/load-source-registry-and-file-aliases.sh',
+    'scripts/harbourview-import/validate-canonical-package.mjs',
+    'scripts/harbourview-import/validate-hv-import-staging.sql',
+    'supabase/migrations/20260611123000_create_hv_import_staging_tables.sql',
+    'supabase/migrations/20260611123100_harden_hv_import_staging_rls.sql',
+    'supabase/migrations/20260611123200_add_hv_import_validation_views.sql',
+    'tests/hv-import-public-dto-leakage.spec.ts',
   ]),
 };
 

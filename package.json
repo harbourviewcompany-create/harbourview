@@ -33,6 +33,7 @@
     "test:genetics-routing": "node scripts/test-genetics-routing-logic.mjs",
     "test:intelligence-os": "vitest run tests/intelligence-os/extraction.test.ts",
     "test:e2e": "npx -y -p @playwright/test@1.54.0 playwright test",
+    "test:hv-import-public-leakage": "npx -y -p @playwright/test@1.54.0 playwright test tests/hv-import-public-dto-leakage.spec.ts",
     "test:full-scope:script-uniqueness": "node scripts/test-package-script-uniqueness.mjs",
     "test:full-scope:routes": "node scripts/test-route-capability-registry.mjs",
     "test:full-scope:content": "node scripts/test-content-inventory.mjs",
@@ -66,6 +67,8 @@
     "source-import:build": "tsx scripts/source-import/build-source-import-batches.ts",
     "source-import:push": "tsx scripts/source-import/push-source-import-batches.ts",
     "source-import:dry-run": "SOURCE_IMPORT_DRY_RUN=1 tsx scripts/source-import/push-source-import-batches.ts",
+    "hv-import:validate-package": "node scripts/harbourview-import/validate-canonical-package.mjs",
+    "hv-import:load-control": "bash scripts/harbourview-import/load-source-registry-and-file-aliases.sh",
     "test:country-role": "vitest run tests/roles/country-role-resolver.test.ts"
   },
   "dependencies": {
